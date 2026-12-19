@@ -42,12 +42,11 @@
 
 ## ⏳ 待完成
 
-1. **`feat/pda-func` 尚未合併**：需開 PR → main（Invoice + Marquee + 省電）。這是最大的未闭合項。
-2. **未 commit 的檔案**：`AGENTS.md`、`test/test_core/`（目前 untracked）。
-3. ~~README 缺 Marquee 介紹~~、~~授權不一致~~：已修（2026-12-19）— README 補上 Marquee 章節、授權改為 GPL-3.0（與 LICENSE 檔一致）。
-5. **測試僅 smoke 層級**：只測常數/預設值；App 邏輯綁死 `sys` 與硬體，尚無可脱离 ESP32 的單元測試。板上實際跑 `pio test` 也尚未驗證過（需要接 M5Paper）。
-6. **無 CI**：目前没有任何自動 build/test 流水線（建 GitHub Actions 跑 `pio run` + test 編譯是最便宜的起点）。
-7. 過時本地分支 3 個（見上表）可清。
+1. **PR #6 待審查合併**：`feat/pda-func` → main（Invoice + Marquee + 省電 + AGENTS/測試工具）。合併後刪除已合併的過時分支。
+2. ~~README 缺 Marquee 介紹~~、~~授權不一致~~：已修（2026-12-19）— README 補上 Marquee 章節、授權改為 GPL-3.0（與 LICENSE 檔一致）。
+3. **測試僅 smoke 層級**：只測常數/預設值；App 邏輯綁死 `sys` 與硬體，尚無可脱离 ESP32 的單元測試。板上實際跑 `pio test` 也尚未驗證過（需要接 M5Paper）。
+4. **無 CI**：目前没有任何自動 build/test 流水線（建 GitHub Actions 跑 `pio run` + test 編譯是最便宜的起点）。
+5. 過時本地分支 3 個（見上表）可清。
 
 ## 快速驗證指令
 
