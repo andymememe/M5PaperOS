@@ -59,6 +59,12 @@
     
     - 顯示載具條碼。
         
+7. **Marquee (跑馬燈)**：
+    
+    - 橫向捲動顯示自訂訊息，文字由 SD 卡 `/Marquee/data.txt` 讀取。
+        
+    - **Web 設定模式**：開啟熱點 `M5Paper-Marquee`（固定 IP `192.168.4.1`），用瀏覽器連線即可上傳/編輯訊息。
+        
 
 ---
 
@@ -162,4 +168,4 @@ M5PaperOS 針對 **多功能撥輪 (Multi-function Button)** 與 **觸控螢幕*
 
 ## 📝 License
 
-本專案依照原始碼授權規範（請自行補充，如 MIT License）。
+本專案以 **GNU GPLv3** 授權，完整條款見 [LICENSE](LICENSE) 檔案。
